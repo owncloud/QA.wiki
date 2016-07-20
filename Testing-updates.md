@@ -21,5 +21,5 @@ Edit "config.php" in ownCloud and set the value of "update.server.url" to the lo
 In the command below, replace "http://localhost/update-server" with the URL of the update server to test.
 
 ```
-% sed -r -i -e "s#https://updates\\.owncloud\\.com/server/#http://localhost/update-server/#g" updater/src/Utils/Fetcher.php lib/private/updater.php apps/updater/lib/channel.php
+% sed -r -i -e "s#https://updates\\.owncloud\\.com/server/#http://localhost/update-server/#g" updater/src/Utils/Fetcher.php lib/private/updater.php apps/updater/lib/channel.php apps/updater/lib/app.php
 ```
